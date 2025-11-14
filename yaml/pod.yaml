@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-label
+  namespace: karpenter
+spec:
+  nodeSelector:
+    topology.kubernetes.io/zone: us-east-1b
+  containers:
+    - name: pause
+      image: k8s.gcr.io/pause:3.5
+

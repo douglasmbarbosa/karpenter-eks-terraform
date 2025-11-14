@@ -1,0 +1,4 @@
+bucket         = "your-s3-bucket-for-terraform-state" # Altere para o nome do seu bucket S3
+key            = "karpenter/dev/terraform.tfstate"    # Altere para o caminho desejado no bucket S3
+region         = "us-east-1"                          # Altere para a sua região da AWS
+profile        = "your-aws-profile"                   # Altere para o seu perfil da AWS

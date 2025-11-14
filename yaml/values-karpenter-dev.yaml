@@ -1,0 +1,9 @@
+affinity: null
+
+nodeSelector:
+    kubernetes.io/os: linux
+    eks.amazonaws.com/nodegroup: your-eks-nodegroup # Altere para o nome do seu nodegroup
+topologySpreadConstraints:
+    - maxSkew: 2
+      topologyKey: topology.kubernetes.io/zone
+      whenUnsatisfiable: ScheduleAnyway
